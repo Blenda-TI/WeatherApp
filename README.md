@@ -47,5 +47,10 @@ Este repositório contém exclusivamente o **Front-end** da aplicação. Seguind
 
 4. **Acesse:** `http://localhost:3000`
 
+## 🚀 Deploy
+
+Acesse o projeto online:  
+🔗 **[https://weather-faeterj.vercel.app/](https://weather-faeterj.vercel.app/)**
+
 ---
 **Desenvolvido por Blenda Moreira** *Faculdade de Educação Tecnológica do Estado do Rio de Janeiro (FAETERJ-BM)*
